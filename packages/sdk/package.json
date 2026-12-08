@@ -112,7 +112,6 @@
         "@types/prop-types": "^15.7.12",
         "@types/react": "^16.14.60",
         "@types/styled-system__core": "^5.1.6",
-        "@vercel/analytics": "^1.4.1",
         "core-js": "^3.4.8",
         "emotion": "^10.0.23",
         "fast-deep-equal": "^3.1.1",
