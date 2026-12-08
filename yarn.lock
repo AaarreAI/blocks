@@ -20124,8 +20124,3 @@ zip-stream@^4.0.0, zip-stream@^4.1.0:
     archiver-utils "^3.0.4"
     compress-commons "^4.1.2"
     readable-stream "^3.6.0"
-
-"@vercel/analytics@^1.4.1":
-  version "2.0.1"
-  resolved "https://registry.yarnpkg.com/@vercel/analytics/-/analytics-2.0.1.tgz#d7d7bd37af7cfbeea95db5f132ae4889f4d26407"
-  integrity sha512-MTQG6V9qQrt1tUdFxlQQBfzWEb2KEVmvRzlLYjVH6IhN13GVXMd4+Vw+ypUtjZX+1sLo1gKHSFt+Vfq7rM1BdkUehk2g==
